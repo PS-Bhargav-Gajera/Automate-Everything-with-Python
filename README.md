@@ -61,7 +61,6 @@ python export_dvdrental_report.py
 | Q12| A Reusable Film Catalog          | CREATE VIEW                            |
 | Q13| Cached Revenue by Category       | CREATE MATERIALIZED VIEW               |
 | Q14| Stage the Top 10                 | CREATE TEMP TABLE                      |
-| Q15| *(pending)*                      | —                                      |
 
 ## Output
 
